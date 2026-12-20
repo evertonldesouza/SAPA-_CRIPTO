@@ -808,6 +808,16 @@ comportando agora.
 
 ## Padrão de contribuição e documentação
 
+O [fluxo de desenvolvimento](desenvolvimento/FLUXO.md), inspirado nas ideias
+públicas do [Superpowers](https://github.com/obra/superpowers), organiza
+entendimento, plano, testes, revisão e entrega sem depender de plugin ou
+ferramenta de agentes específica. Mudanças relevantes usam o
+[modelo de plano](desenvolvimento/modelos/plano.md); o CI verifica a estrutura
+dos planos, não sua qualidade nem aprovação.
+
+Há uma [proposta não aprovada de análise por etapas especializadas](desenvolvimento/planos/analise-por-etapas.md).
+Ela ainda não está implementada, não usa LLM e não autoriza execução de ordens.
+
 Para cada melhoria, correção ou mudança de comportamento:
 
 1. Atualize este README quando instalação, configuração, API, arquitetura ou
@@ -845,6 +855,7 @@ TrendBot/
 │   ├── main.py                   # API FastAPI
 │   └── static/                   # painel (HTML/CSS/JS puro, SVG próprio)
 ├── tests/                        # testes Python e checagem dos dois painéis
+├── desenvolvimento/             # fluxo, modelo e propostas de planos
 ├── docs/                         # GitHub Pages e núcleo JS compartilhado
 ├── trendbot_engine.py            # compatibilidade com o pipeline v1
 ├── trendbot_coleta.py            # compatibilidade com a coleta v1

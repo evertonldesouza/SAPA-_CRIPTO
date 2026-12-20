@@ -58,6 +58,9 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: git diff --name-only "$BASE_SHA" HEAD | python3 scripts/verificar_documentacao.py
 
+      - name: Conferir estrutura dos planos de desenvolvimento
+        run: python3 scripts/verificar_plano.py desenvolvimento/modelos/plano.md desenvolvimento/planos/*.md
+
   painel:
     name: Painel (JS)
     # O painel é servido direto do docs/ e não era validado por nada. Já

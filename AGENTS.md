@@ -97,6 +97,14 @@ um snapshot fixo no build, sem `recomendacao.json`. Teste os dois modos.
 - **verifique o teste por mutação**: reverta a correção e confirme que o teste
   falha. Teste que passa com o defeito de volta não está segurando nada.
 
+## Fluxo de desenvolvimento
+
+Siga `desenvolvimento/FLUXO.md`: entender antes de implementar, planejar
+mudanças relevantes, testar com evidências e revisar o diff. O fluxo é
+proporcional ao risco e não altera as instruções da plataforma sobre branches,
+permissões ou aprovação. Use o plano em `desenvolvimento/modelos/plano.md`.
+Propostas não aprovadas não são autorização para implementá-las.
+
 ## Em toda melhoria
 
 - Atualize `readme.md` para mudanças de instalação, configuração, contrato,
